@@ -5,6 +5,12 @@
 
 # Tema : 
 ## VISUALICION  DE DATOS EN PYTHON  
+
+# Objetivos: 
+
+1. Transformar la base de datos con pandas, para poder hacer la visualización de la misma.
+2. Generar visualización haciendo uso de bokeh y presentarlas en jupyter con la información de la temática de Ecuador en cifras.
+ 
 #  Python
 
 ![python](https://jagonzalez.org/wp-content/uploads/2014/12/desarrollo-python1.jpg)
